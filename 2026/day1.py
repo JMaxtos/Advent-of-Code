@@ -1,4 +1,4 @@
-def partOne(file):
+def partOne():
     with open("input.txt", "r") as input:
         id_values = input.read().split("\n")
     ids = {}
@@ -15,7 +15,7 @@ def partOne(file):
     return result
 
 
-def partTwo(file):
+def partTwo():
     with open("input.txt", "r") as input:
         id_values = input.read().split("\n")
     ids = {}
